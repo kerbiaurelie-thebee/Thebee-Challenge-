@@ -1,8 +1,12 @@
-THEBEE CHALLENGE — VERSION DE PRESENTATION
+THEBEE CHALLENGE — VERSION DE DÉMONSTRATION CORRIGÉE
 
-Ouvrir index.html dans un navigateur pour afficher la page de connexion illustrée validée.
-Après saisie d'un e-mail et d'un mot de passe, l'application de démonstration s'ouvre.
+Sur Android :
+1. Extraire entièrement le ZIP dans un dossier.
+2. Ouvrir le dossier extrait.
+3. Appuyer sur index.html et choisir Chrome.
+4. Saisir une adresse e-mail et un mot de passe quelconques pour accéder à la démonstration.
+5. Le bouton Déconnexion permet de revenir à la page d'accueil.
 
-IMPORTANT : cette archive est un prototype local de présentation. Le formulaire ne vérifie pas réellement les identifiants, la création de compte est simulée et les données restent sur cet appareil. Il n'y a pas encore d'authentification sécurisée, de confirmation d'e-mail ni de base de données partagée entre les trois participantes.
-
-Le visuel de connexion reprend l'image de référence fournie. Les champs et zones de clic sont superposés à l'image pour rendre la maquette interactive.
+IMPORTANT :
+Cette version est une démonstration locale. La connexion n'est pas sécurisée et les données ne sont pas partagées entre les trois participantes. Pour une vraie application publique, il faudra la déployer et connecter un service d'authentification et une base de données.
+Ne pas ouvrir index.html directement depuis l'aperçu du ZIP : il faut d'abord extraire le dossier complet, avec app.html et le dossier assets.

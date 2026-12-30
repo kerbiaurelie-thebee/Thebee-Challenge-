@@ -5,13 +5,24 @@
 @media(min-width:681px){.login-wrap{padding:18px}.login-art{border-radius:22px;overflow:hidden;box-shadow:0 12px 40px #5b4b241c}}
 </style></head><body>
 <section class="login-wrap" id="loginScreen"><form class="login-art" id="loginForm" aria-label="Connexion Thebee challenge"><input class="email" id="email" type="email" placeholder="Adresse e-mail" autocomplete="email" required aria-label="Adresse e-mail"><input class="password" id="password" type="password" placeholder="Mot de passe" autocomplete="current-password" required aria-label="Mot de passe"><div class="login-error" id="loginError"></div><button class="hit submit" type="submit" aria-label="Se connecter"></button><button class="hit register" type="button" id="registerBtn" aria-label="Créer mon compte"></button><button class="hit forgot" type="button" id="forgotBtn" aria-label="Mot de passe oublié"></button></form></section>
-<section class="app-shell" id="appScreen"><div class="demo-banner">Mode démonstration locale : la connexion et les données ne sont pas encore reliées à une base partagée sécurisée.</div><header class="topbar"><div class="brand">Thebee <span>challenge</span></div><button class="logout" id="logoutBtn">Déconnexion</button></header><iframe id="appFrame" title="Application Thebee challenge"></iframe></section>
+<section class="app-shell" id="appScreen"><div class="demo-banner">Mode démonstration locale : la connexion et les données ne sont pas encore reliées à une base partagée sécurisée.</div><p style="padding:18px;text-align:center">Ouverture de Thebee challenge…</p></section>
 <script>
-const login=document.getElementById('loginScreen'),app=document.getElementById('appScreen'),frame=document.getElementById('appFrame'),err=document.getElementById('loginError');
-function enter(email){localStorage.setItem('thebee-demo-session',email);login.style.display='none';app.classList.add('visible');if(!frame.src)frame.src='app.html';}
-if(localStorage.getItem('thebee-demo-session'))enter(localStorage.getItem('thebee-demo-session'));
-document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();const email=document.getElementById('email').value.trim();const password=document.getElementById('password').value;if(!email||password.length<1){err.textContent='Renseigne ton adresse e-mail et ton mot de passe.';return;}err.textContent='';enter(email)});
-document.getElementById('registerBtn').onclick=()=>{const email=prompt('Adresse e-mail pour créer ton compte :');if(!email)return;const password=prompt('Choisis un mot de passe (démo locale uniquement) :');if(password)enter(email)};
+const login=document.getElementById('loginScreen');
+const err=document.getElementById('loginError');
+document.getElementById('loginForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const email=document.getElementById('email').value.trim();
+  const password=document.getElementById('password').value;
+  if(!email || !password){err.textContent='Renseigne ton adresse e-mail et ton mot de passe.';return;}
+  // Démonstration locale uniquement : on ouvre directement le fichier de l'application.
+  try { localStorage.setItem('thebee-demo-session', email); } catch(e) {}
+  window.location.href='app.html';
+});
+document.getElementById('registerBtn').onclick=()=>{
+  const email=prompt('Adresse e-mail pour créer ton compte :');
+  if(!email)return;
+  const password=prompt('Choisis un mot de passe (démo locale uniquement) :');
+  if(password){try{localStorage.setItem('thebee-demo-session',email);}catch(e){} window.location.href='app.html';}
+};
 document.getElementById('forgotBtn').onclick=()=>alert('La récupération du mot de passe sera disponible après le branchement de l’authentification sécurisée.');
-document.getElementById('logoutBtn').onclick=()=>{localStorage.removeItem('thebee-demo-session');app.classList.remove('visible');login.style.display='flex';};
 </script></body></html>

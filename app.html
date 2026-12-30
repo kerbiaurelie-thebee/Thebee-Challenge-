@@ -75,7 +75,7 @@ footer{font-family:Georgia,serif;color:#887d67}
 
 </head>
 <body>
-<header><div class="brand">Thebee <span>challenge</span> 🐝<span aria-hidden="true" style="display:inline-block;font-family:Georgia,serif;font-size:.42em;vertical-align:top;transform:rotate(18deg);margin-left:-3px">👟</span></div><p class="tag">On transpire ensemble, on trinque ensemble !</p></header>
+<header><button id="thebeeLogout" type="button" style="float:right;border:1px solid #d9c99f;border-radius:22px;background:#fffaf0;padding:9px 14px;color:#40382b;cursor:pointer">Déconnexion</button><div class="brand">Thebee <span>challenge</span> 🐝<span aria-hidden="true" style="display:inline-block;font-family:Georgia,serif;font-size:.42em;vertical-align:top;transform:rotate(18deg);margin-left:-3px">👟</span></div><p class="tag">On transpire ensemble, on trinque ensemble !</p></header>
 <nav id="nav">
 <button class="active" data-view="home">Accueil</button><button data-view="calendar">Calendrier 2027</button><button data-view="running">Course collective</button><button data-view="activities">Activités</button><button data-view="ranking">Classements</button><button data-view="profile">Mon profil</button><button data-view="rules">Règles d'or</button>
 </nav>
@@ -137,4 +137,10 @@ $('activityForm').onsubmit=e=>{e.preventDefault();state.activities.push({type:$(
 $('addKm').onclick=()=>{state.myRunKm=Number(state.myRunKm||0)+1;save()};$('removeKm').onclick=()=>{state.myRunKm=Math.max(0,Number(state.myRunKm||0)-1);save()};
 $('boost').onclick=()=>{$('boostText').textContent=['Chaque répétition compte. Même les petites victoires font les grands parcours ! 🐝','Tu n’as pas besoin d’être au top tous les jours. Juste de revenir quand tu peux.','La seule personne à battre, c’est celle que tu étais hier.','Respire, relève la tête : tu fais déjà partie de la ruche !'][Math.floor(Math.random()*4)]};
 render();
-</script></body></html>
+</script><script>
+document.getElementById('thebeeLogout')?.addEventListener('click',()=>{
+  try{localStorage.removeItem('thebee-demo-session');}catch(e){}
+  window.location.href='index.html';
+});
+</script>
+</body></html>
