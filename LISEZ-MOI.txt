@@ -1,17 +1,8 @@
-THEBEE CHALLENGE — MAQUETTE VISUELLE VALIDÉE
+THEBEE CHALLENGE — VERSION DE PRESENTATION
 
-Cette archive contient la maquette portrait validée pour la page de connexion :
-- plateau du Larzac en arrière-plan
-- trois sportifs vus de dos, sans se toucher
-- tenues et chaussures Nike
-- identité jaune, crème et vert olive
-- logo calligraphié et formulaire de connexion représenté dans la maquette
+Ouvrir index.html dans un navigateur pour afficher la page de connexion illustrée validée.
+Après saisie d'un e-mail et d'un mot de passe, l'application de démonstration s'ouvre.
 
-Ouvrir index.html pour afficher la maquette.
+IMPORTANT : cette archive est un prototype local de présentation. Le formulaire ne vérifie pas réellement les identifiants, la création de compte est simulée et les données restent sur cet appareil. Il n'y a pas encore d'authentification sécurisée, de confirmation d'e-mail ni de base de données partagée entre les trois participantes.
 
-IMPORTANT
-Ceci est un paquet de référence visuelle uniquement. Ce n'est pas la mise à jour complète de l'application :
-il ne contient pas le code source de l'application précédente, son authentification, sa base de données,
-ses classements, ses défis ou ses fonctionnalités. Il ne faut pas le déployer à la place de l'application.
-Pour intégrer ce visuel sans perdre les fonctionnalités existantes, il faut repartir du dépôt GitHub
-ou d'une copie du code source de l'application.
+Le visuel de connexion reprend l'image de référence fournie. Les champs et zones de clic sont superposés à l'image pour rendre la maquette interactive.
