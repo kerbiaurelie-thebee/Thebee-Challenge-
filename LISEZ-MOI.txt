@@ -1,0 +1,19 @@
+# Thebee challenge — mise à jour
+
+## Contenu
+- `index.html` : application web responsive en français.
+- `manifest.webmanifest` : métadonnées pour l'installation comme application web.
+
+## Intégration
+Remplace les fichiers correspondants de ton projet par ceux de ce dossier, puis redéploie le site.
+
+## Important : limites de cette version
+Cette mise à jour est une version front-end de démonstration. Les données sont enregistrées dans le navigateur (`localStorage`) de l'appareil utilisé.
+Elle ne fournit pas encore :
+- de comptes avec inscription e-mail / mot de passe ;
+- de synchronisation entre plusieurs participants ou appareils ;
+- de classement collectif fiable en temps réel ;
+- de notifications automatiques à 9 h et 18 h ;
+- de panneau administrateur sécurisé.
+
+Ces fonctions nécessitent un service backend (authentification + base de données + tâches/notifications). Ne présente pas cette version comme une application collaborative finalisée.
