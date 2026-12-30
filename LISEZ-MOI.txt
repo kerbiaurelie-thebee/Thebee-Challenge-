@@ -1,19 +1,17 @@
-# Thebee challenge — mise à jour
+THEBEE CHALLENGE — MAQUETTE VISUELLE VALIDÉE
 
-## Contenu
-- `index.html` : application web responsive en français.
-- `manifest.webmanifest` : métadonnées pour l'installation comme application web.
+Cette archive contient la maquette portrait validée pour la page de connexion :
+- plateau du Larzac en arrière-plan
+- trois sportifs vus de dos, sans se toucher
+- tenues et chaussures Nike
+- identité jaune, crème et vert olive
+- logo calligraphié et formulaire de connexion représenté dans la maquette
 
-## Intégration
-Remplace les fichiers correspondants de ton projet par ceux de ce dossier, puis redéploie le site.
+Ouvrir index.html pour afficher la maquette.
 
-## Important : limites de cette version
-Cette mise à jour est une version front-end de démonstration. Les données sont enregistrées dans le navigateur (`localStorage`) de l'appareil utilisé.
-Elle ne fournit pas encore :
-- de comptes avec inscription e-mail / mot de passe ;
-- de synchronisation entre plusieurs participants ou appareils ;
-- de classement collectif fiable en temps réel ;
-- de notifications automatiques à 9 h et 18 h ;
-- de panneau administrateur sécurisé.
-
-Ces fonctions nécessitent un service backend (authentification + base de données + tâches/notifications). Ne présente pas cette version comme une application collaborative finalisée.
+IMPORTANT
+Ceci est un paquet de référence visuelle uniquement. Ce n'est pas la mise à jour complète de l'application :
+il ne contient pas le code source de l'application précédente, son authentification, sa base de données,
+ses classements, ses défis ou ses fonctionnalités. Il ne faut pas le déployer à la place de l'application.
+Pour intégrer ce visuel sans perdre les fonctionnalités existantes, il faut repartir du dépôt GitHub
+ou d'une copie du code source de l'application.
