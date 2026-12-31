@@ -1,11 +1,9 @@
-THEBEE CHALLENGE — V4
+THEBEE CHALLENGE — V5
 
-Modifications intégrées :
-- Accueil : nombre quotidien de pompes et squats, chacun avec un bouton Valider. Aucun champ de saisie.
-- Course collective : bouton +1 km qui incrémente le compteur commun une seule fois pour l'équipe.
-- Activités : choix par tuiles avec emojis, sans menu déroulant ; saisie durée et distance ; date d'intégration automatique, pas de date à saisir.
-- BZZZ convivial : tous les 15 jours de double défi quotidien validé.
+Noms : Aurélie, Kerbi et Kéo.
+Mascotte : abeille sportive minimaliste au trait fin.
+Bloc de motivation simplifié : « Petit boost » / « Encore ».
 
-Le projet conserve le stockage local du navigateur du prototype précédent. Le kilomètre collectif et les données ne sont donc pas synchronisés entre plusieurs appareils sans backend partagé.
+Le ZIP contient index.html et le cahier des charges actualisé. Pour publier, remplace le index.html à la racine du dépôt GitHub et conserve les fichiers de configuration existants.
 
-Déploiement : remplacer index.html à la racine du dépôt GitHub par ce fichier. Garder les autres fichiers de configuration du dépôt.
+IMPORTANT — prototype local : les données sont stockées dans le navigateur. Les trois participantes ne partagent pas encore leurs points, activités ou kilomètres entre téléphones. Il manque une authentification et une base de données commune pour obtenir un véritable classement collectif. Le poids de référence reste local. Le bouton BZZZ ne fait qu'enregistrer localement la réalisation du rendez-vous, sans envoyer d'invitation.
