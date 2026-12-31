@@ -1,17 +1,30 @@
-THEBEE CHALLENGE — MAQUETTE VISUELLE VALIDÉE
+# Thebee challenge — reconstruction visuelle
 
-Cette archive contient la maquette portrait validée pour la page de connexion :
-- plateau du Larzac en arrière-plan
-- trois sportifs vus de dos, sans se toucher
-- tenues et chaussures Nike
-- identité jaune, crème et vert olive
-- logo calligraphié et formulaire de connexion représenté dans la maquette
+Cette archive est une reconstruction autonome du prototype à partir des décisions et spécifications conservées au 31 décembre 2026.
 
-Ouvrir index.html pour afficher la maquette.
+## Lancer l'application
+Ouvrir `index.html` dans un navigateur récent (Chrome, Firefox, Safari ou Edge). Une connexion Internet est nécessaire uniquement pour charger les polices Google ; l'application fonctionne sans elles avec une police de secours.
 
-IMPORTANT
-Ceci est un paquet de référence visuelle uniquement. Ce n'est pas la mise à jour complète de l'application :
-il ne contient pas le code source de l'application précédente, son authentification, sa base de données,
-ses classements, ses défis ou ses fonctionnalités. Il ne faut pas le déployer à la place de l'application.
-Pour intégrer ce visuel sans perdre les fonctionnalités existantes, il faut repartir du dépôt GitHub
-ou d'une copie du code source de l'application.
+## Identité visuelle validée
+- Interface mobile portrait, défilement vertical et navigation fixe en bas.
+- Fond crème, jaune pastel `#F7E9A9`, olive doux `#B7C19A`, cartes arrondies et ombres discrètes.
+- Titres calligraphiques / élégants.
+- Logo Thebee challenge avec chaussures de running accrochées au G à réintégrer dans la version graphique finale.
+- Abeille remplacée par une illustration sportive au trait fin, esprit tatouage / line art. Pas de photographie.
+
+## Fonctionnalités présentes dans ce prototype
+- Accueil et double défi quotidien pompes + squats.
+- Progression : 1 répétition le 1er janvier 2027, puis +1 chaque jour.
+- Validation séparée des deux exercices, points et série de régularité.
+- Calendrier 2027 avec statut des journées.
+- Enregistrement des activités sportives et calcul automatique du sport le plus pratiqué.
+- Défi collectif de course à pied pour exactement trois participantes, avec objectif mensuel progressif de 15 km en janvier à 50 km en décembre.
+- Classement de démonstration, trophées, encouragements et FUN FACT.
+- BZZZ convivial tous les 10 jours : la dernière du classement invite les deux autres, avec ou sans alcool ; rappel visible tant qu'il n'est pas marqué comme réalisé.
+- Profil, « Blaze de winner » et poids de référence au 1er janvier, conservé localement et non affiché dans le classement.
+- Règles d'or et bienveillance.
+
+## Limites techniques importantes
+C'est un prototype fonctionnel local : les données sont enregistrées dans le stockage du navigateur sur l'appareil utilisé. Il ne contient pas de système de comptes e-mail, de connexion sécurisée, de synchronisation entre les trois participantes, de notifications serveur ni de classement réellement partagé. Ces éléments nécessitent un backend et une base de données (par exemple Supabase) ainsi que la configuration des comptes et des autorisations. Ne pas présenter cette archive comme une application collaborative déjà opérationnelle.
+
+Le dépôt GitHub précédemment indiqué était privé et inaccessible depuis l'assistant ; cette reconstruction ne garantit donc pas la compatibilité avec les fichiers exacts de l'ancien dépôt. Avant de remplacer un déploiement existant, conserver une copie de sauvegarde du projet actuel.
