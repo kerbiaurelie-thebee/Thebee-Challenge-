@@ -7,7 +7,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+*{box-sizing:border-box} :root{--cream:#fffdf5;--yellow:#F7E9A9;--olive:#B7C19A;--dark:#596044;--ink:#383b2d;--muted:#858675;--line:#ece8d8;--white:#fff}body{margin:0;background:#fbf8ee;color:var(--ink);font-family:"DM Sans",sans-serif;padding-bottom:90px}.top{max-width:760px;margin:auto;padding:20px 20px 12px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:9px}.bee-mark{width:53px;height:46px}.bee-mark svg{width:100%;height:100%}.brand-name{font:700 25px "Playfair Display",serif;color:var(--dark);letter-spacing:-.7px}.brand-name span{font-style:italic}.tagline{font-size:10px;color:var(--muted);letter-spacing:.5px}.year-pill,.soft-pill{background:#f1eddb;color:var(--dark);border-radius:30px;padding:7px 11px;font-size:10px;font-weight:700;letter-spacing:.7px}main{max-width:760px;margin:auto;padding:8px 18px 30px}.page{display:none}.page.active{display:block}.welcome{display:flex;justify-content:space-between;align-items:center;padding:20px 4px 18px}.eyebrow{font-size:10px;letter-spacing:1.6px;font-weight:700;color:#929579;margin:0 0 8px}h1{font:600 32px/1.12 "Playfair Display",serif;color:var(--dark);margin:0 0 10px}h1 em{color:#9ba77a}h2{font:600 20px "Playfair Display",serif;color:var(--dark);margin:2px 0 12px}.hero-bee{font-size:46px;filter:grayscale(.2)}.daily-card{background:var(--yellow);border-radius:25px;padding:20px;box-shadow:0 8px 22px #8e86501a}.card-head,.section-row,.calendar-head{display:flex;align-items:center;justify-content:space-between}.date-chip{background:#fff9dc;border-radius:20px;padding:7px 11px;color:var(--dark);font-size:10px;font-weight:700}.exercise-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.exercise{background:#fffdf4c9;border-radius:18px;padding:14px 10px;text-align:center;display:flex;flex-direction:column;align-items:center}.exercise-icon{font-size:19px;color:var(--dark)}.exercise strong{font:700 36px "Playfair Display",serif;color:var(--dark);margin:3px}.exercise>span:nth-of-type(2){font-size:12px;color:#777a65}.validate,.primary{border:0;background:var(--dark);color:white;border-radius:22px;padding:10px 18px;font:600 12px "DM Sans";cursor:pointer;margin-top:12px}.validate.done{background:#8c9a70}.exercise small{font-size:10px;color:#7a7c69;margin-top:6px}.hint,.sub{font-size:12px;color:#777a6b;line-height:1.5}.progress{height:7px;background:#ffffffa8;border-radius:20px;overflow:hidden;margin-top:13px}.progress>div{height:100%;width:0;background:#71805a;border-radius:20px;transition:width .25s}.progress-caption{text-align:right;font-size:10px;color:#777a65;margin-top:6px}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.stat-card,.card{background:var(--cream);border:1px solid #efecdf;border-radius:21px;padding:17px;margin:12px 0;box-shadow:0 5px 17px #5b57300b}.stat-card span{font-size:11px;color:#777a6b}.stat-card strong{display:block;font:700 25px "Playfair Display",serif;color:var(--dark);margin:6px 0}.stat-card small{font-size:10px;color:#999989}.boost{display:flex;align-items:center;justify-content:space-between;background:#eef0e5}.boost p,.fun p,.card p{font-size:12px;line-height:1.55;color:#777a6b}.round-btn{border:0;background:var(--olive);color:var(--dark);border-radius:50%;width:39px;height:39px;font-size:20px}.fun{background:#fff8df}.calendar-head{margin-bottom:14px}.calendar-head button{border:0;background:#f1eddb;border-radius:50%;width:32px;height:32px;color:var(--dark);font-size:20px}.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.calendar-grid>div{text-align:center;font-size:10px;padding:8px 0;border-radius:9px}.calendar-grid .weekday{color:#999;font-weight:700}.calendar-grid .day{background:#f5f2e7;min-height:31px;color:#666}.calendar-grid .day.done{background:#dce4ca;color:#455037;font-weight:700}.calendar-grid .day.partial{background:#f8edc1}.calendar-grid .day.today{outline:2px solid #a6b187}.legend{display:flex;gap:14px;margin-top:15px;font-size:10px;color:#777}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#eee8d8;margin-right:4px}.dot.done{background:#aab98b}.dot.partial{background:#ecd78b}label{display:block;font-size:11px;color:#777a6b;margin:12px 0}input,select{display:block;width:100%;margin-top:6px;border:1px solid var(--line);border-radius:12px;padding:12px;background:white;color:var(--ink);font:13px "DM Sans";outline-color:var(--olive)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.primary{width:100%;padding:13px}.secondary{border:1px solid #aab38e;background:#f4f5ed;color:var(--dark);padding:11px 15px;border-radius:20px;font-weight:600;font-size:11px}.activity-item{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:12px 0;font-size:12px}.activity-item small{display:block;color:#999;margin-top:4px}.activity-item strong{color:var(--dark)}.empty{color:#999;font-size:12px}.privacy{background:#f2f3ec;padding:10px;border-radius:12px;font-size:10px!important}.rules{padding-left:18px;color:#777a6b;font-size:12px;line-height:1.9}.ranking-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.rank-num{font:700 18px "Playfair Display";color:#a1a982;width:20px}.avatar{width:36px;height:36px;border-radius:50%;background:var(--yellow);display:grid;place-items:center}.rank-name{flex:1;font-size:12px;font-weight:700}.rank-name small{display:block;font-weight:400;color:#999;margin-top:3px}.rank-points{font:700 16px "Playfair Display";color:var(--dark)}.trophies{display:flex;gap:9px;flex-wrap:wrap}.trophy{background:#f5f1df;border-radius:13px;padding:10px;font-size:11px}.trophy span{font-size:20px;display:block;margin-bottom:4px}.trophy.locked{opacity:.4}.bzzz{background:#f3f0dc}.bzzz-status{font-weight:700;color:var(--dark)!important}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:9999;pointer-events:auto;background:#fffdf5ed;backdrop-filter:blur(12px);border-top:1px solid #eee9d9;display:flex;justify-content:center;padding:8px max(5px,calc((100vw - 760px)/2)) calc(8px + env(safe-area-inset-bottom))}.nav-item{position:relative;z-index:10000;pointer-events:auto;touch-action:manipulation;flex:1;max-width:130px;border:0;background:none;color:#969786;font:500 9px "DM Sans";display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px;cursor:pointer}.nav-item span{font-size:20px}.nav-item.active{color:var(--dark);font-weight:700}.nav-item.active span{background:#f6edc5;border-radius:12px;padding:2px 13px}#toast{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:var(--dark);color:white;padding:10px 16px;border-radius:20px;font-size:11px;opacity:0;pointer-events:none;transition:opacity .2s}#toast.show{opacity:1}@media(min-width:650px){main{padding-top:18px}.welcome h1{font-size:40px}.daily-card{padding:25px}.exercise-grid{gap:20px}.card{padding:22px}}
+.hero-bee{width:118px;height:100px;display:grid;place-items:center}.hero-bee svg{width:100%;height:100%;overflow:visible}.rep-entry{display:block;width:100%;margin:8px 0 0;font-size:10px;color:#777a65}.rep-entry input{max-width:100%;padding:8px;text-align:center;border-radius:9px;font-size:12px}.exercise .validate{margin-top:8px;width:100%}.exercise small{min-height:12px}
+
+/* Navigation and exercise controls hardening */
+main .page{display:none!important}
+main .page.active{display:block!important}
+.bottom-nav{z-index:9999;pointer-events:auto}
+.bottom-nav .nav-item{position:relative;z-index:10000;touch-action:manipulation;cursor:pointer}
+.bottom-nav .nav-item *{pointer-events:none}
+.rep-entry{width:100%;margin:8px 0 2px;text-align:left;font-size:10px}
+.rep-entry input{max-width:120px;margin:5px auto 0;text-align:center;padding:8px}
+.rep-entry input:disabled{background:#f0f0e9;color:#777}
+.hero-bee{width:110px;height:90px;display:flex;align-items:center;justify-content:center}
+.hero-bee svg{width:100%;height:100%;overflow:visible}
+.exercise .validate{min-width:145px}
+
+</style>
 </head>
 <body>
 <header class="top">
@@ -37,8 +54,8 @@
   <div class="daily-card">
     <div class="card-head"><div><span class="eyebrow">LE DOUBLE DÉFI</span><h2 id="day-title">Jour 1</h2></div><span class="date-chip" id="date-chip">1 JAN.</span></div>
     <div class="exercise-grid">
-      <div class="exercise"><span class="exercise-icon">✊</span><strong id="push-count">1</strong><span>pompe(s)</span><label class="rep-entry">Réalisées<input id="push-done" type="number" min="0" step="1" placeholder="0"></label><button class="validate" data-ex="pompes">Enregistrer</button><small id="push-status">À faire</small></div>
-      <div class="exercise"><span class="exercise-icon">◉</span><strong id="squat-count">1</strong><span>squat(s)</span><label class="rep-entry">Réalisées<input id="squat-done" type="number" min="0" step="1" placeholder="0"></label><button class="validate" data-ex="squats">Enregistrer</button><small id="squat-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon">✊</span><strong id="push-count">1</strong><span>pompe(s)</span><label class="rep-entry">Réalisées<input id="push-done" type="number" min="0" step="1" placeholder="0"></label><label class="rep-entry">Réalisées <input id="push-done" type="number" min="0" step="1" placeholder="0"></label><button type="button" class="validate" data-ex="pompes">Valider mes pompes</button><small id="push-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon">◉</span><strong id="squat-count">1</strong><span>squat(s)</span><label class="rep-entry">Réalisées<input id="squat-done" type="number" min="0" step="1" placeholder="0"></label><label class="rep-entry">Réalisés <input id="squat-done" type="number" min="0" step="1" placeholder="0"></label><button type="button" class="validate" data-ex="squats">Valider mes squats</button><small id="squat-status">À faire</small></div>
     </div>
     <p class="hint">La progression commence à 1 répétition le 1er janvier, puis augmente de 1 chaque jour.</p>
     <div class="progress"><div id="daily-progress"></div></div><div class="progress-caption" id="daily-caption">0 / 2 défis validés</div>
@@ -80,7 +97,7 @@
   <p class="sub">Les trois winners avancent ensemble.</p>
   <div class="card"><div class="section-row"><h2>Classement général</h2><span class="soft-pill">2027</span></div><div id="ranking-list"></div><p class="hint">Le classement partagé entre participantes nécessite une base de données et des comptes connectés.</p></div>
   <div class="card"><span class="eyebrow">TES TROPHÉES</span><h2>Petites victoires, grandes fiertés</h2><div class="trophies" id="trophies"></div></div>
-  <div class="card bzzz"><span class="eyebrow">🐝 LE BZZZ CONVIVIAL</span><h2>On fête ça ensemble !</h2><p>Tous les 10 jours, la dernière du classement invite les deux autres à un moment convivial, avec ou sans alcool.</p><p id="bzzz-status" class="bzzz-status">Prochain BZZZ : après 10 jours.</p><button id="bzzz-done" class="secondary">Marquer le BZZZ comme réalisé</button></div>
+  <div class="card bzzz"><span class="eyebrow">LE BZZZ CONVIVIAL</span><h2>On fête ça ensemble !</h2><p>Tous les 10 jours, la dernière du classement invite les deux autres à un moment convivial, avec ou sans alcool.</p><p id="bzzz-status" class="bzzz-status">Prochain BZZZ : après 10 jours.</p><button id="bzzz-done" class="secondary">Marquer le BZZZ comme réalisé</button></div>
 </section>
 
 <section id="profile" class="page">
@@ -106,5 +123,110 @@
 <button type="button" class="nav-item" data-page="profile"><span>♡</span>Profil</button>
 </nav>
 <div id="toast" role="status"></div>
-<script src="app.js"></script>
+<script>
+const KEY="thebee_challenge_2027_v1";
+const defaults={profile:{name:"",blaze:"",weight:""},days:{},activities:[],points:0,streak:0,lastStreakDate:null,bzzzDone:0,runDistance:{},month:0};
+let state;try{state={...defaults,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch(e){state={...defaults}}
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){toast("Sauvegarde locale indisponible sur ce navigateur.")}};
+const today=new Date();const year=2027;let viewedMonth=0;
+const monthNames=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+const boosts=["Tu n'as pas besoin d'être parfaite. Juste de commencer.","Même un petit pas te rapproche de ton objectif.","La seule séance perdue est celle que tu n'as pas tentée.","Tu es plus forte que tes excuses du jour.","Fais-le pour la fierté que tu ressentiras après."];
+const facts=["La régularité aide à ancrer une habitude durable.","Marcher quelques minutes est déjà une façon de bouger.","Le repos fait partie de la progression.","L'activité physique peut améliorer l'humeur et le sommeil.","Chaque corps progresse à son propre rythme."];
+function dayIndex(){return Math.max(1,Math.min(365,Math.floor((new Date(year, today.getMonth(),today.getDate())-new Date(year,0,1))/86400000)+1))}
+function keyFor(d){return `${year}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+function challengeCount(d){return Math.max(1,Math.floor((d-new Date(year,0,1))/86400000)+1)}
+function dateObjToday(){return new Date(year,today.getMonth(),today.getDate())}
+function dayRecord(k){return state.days[k]||{pompes:false,squats:false}}
+function renderHome(){
+ const d=dateObjToday(), n=challengeCount(d), k=keyFor(d), rec=dayRecord(k), count=Number(Number(rec.pompes)>0)+Number(Number(rec.squats)>0);
+ $("today-label").textContent=d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).toUpperCase();
+ $("day-title").textContent=`Jour ${n}`;$("date-chip").textContent=d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"}).toUpperCase();
+ $("push-count").textContent=n;$("squat-count").textContent=n;
+ $("push-done").value=rec.pompes?(rec.pompesCount||n):"";
+ $("squat-done").value=rec.squats?(rec.squatsCount||n):"";
+ $("push-done").disabled=!!rec.pompes;$("squat-done").disabled=!!rec.squats;
+ $("push-status").textContent=Number(rec.pompes)>0?`${rec.pompes} répétition(s) enregistrée(s)`:"À faire";$("squat-status").textContent=Number(rec.squats)>0?`${rec.squats} répétition(s) enregistrée(s)`:"À faire";
+ $("push-done").value=Number(rec.pompes)||"";$("squat-done").value=Number(rec.squats)||"";
+ document.querySelector('[data-ex="pompes"]').classList.toggle("done",Number(rec.pompes)>0);document.querySelector('[data-ex="squats"]').classList.toggle("done",Number(rec.squats)>0);
+ document.querySelector('[data-ex="pompes"]').textContent=Number(rec.pompes)>0?"Modifier":"Enregistrer";document.querySelector('[data-ex="squats"]').textContent=Number(rec.squats)>0?"Modifier":"Enregistrer";
+ $("daily-progress").style.width=(count*50)+"%";$("daily-caption").textContent=`${count} / 2 défis validés`;$("points").textContent=state.points||0;$("streak").textContent=`${state.streak||0} jour${state.streak===1?"":"s"}`;
+}
+// Challenge validation: users enter the number actually completed; validation is per exercise.
+document.querySelectorAll(".validate").forEach(btn=>btn.addEventListener("click",()=>{
+ const ex=btn.dataset.ex, input=$(ex==="pompes"?"push-done":"squat-done");
+ const value=Number(input.value);
+ if(!Number.isInteger(value)||value<1){toast("Saisis le nombre de répétitions réalisées.");input.focus();return}
+ const k=keyFor(dateObjToday()),rec=dayRecord(k);
+ if(rec[ex]){toast("Ce défi est déjà validé !");return}
+ rec[ex]=true;rec[ex+"Count"]=value;state.days[k]=rec;state.points=(state.points||0)+10;
+ const complete=rec.pompes&&rec.squats;
+ if(complete){
+   const prev=new Date(dateObjToday());prev.setDate(prev.getDate()-1);
+   const prevRec=dayRecord(keyFor(prev));
+   state.streak=prevRec.pompes&&prevRec.squats?(state.streak||0)+1:1;
+   state.lastStreakDate=k;toast("Double défi validé ! Bravo !");
+ } else toast("Défi validé, continue comme ça !");
+ save();renderAll();
+}));
+function renderCalendar(){
+ $("month-name").textContent=monthNames[viewedMonth]+" 2027";$("run-month-title").textContent=`${monthNames[viewedMonth]} : ${runTarget(viewedMonth)} km`;
+ const grid=$("calendar-grid");grid.innerHTML="";["L","M","M","J","V","S","D"].forEach(x=>{let e=document.createElement("div");e.className="weekday";e.textContent=x;grid.append(e)});
+ const first=new Date(2027,viewedMonth,1),offset=(first.getDay()+6)%7,days=new Date(2027,viewedMonth+1,0).getDate();
+ for(let i=0;i<offset;i++){let e=document.createElement("div");grid.append(e)}
+ for(let d=1;d<=days;d++){let e=document.createElement("div");e.className="day";e.textContent=d;let rec=dayRecord(keyFor(new Date(2027,viewedMonth,d)));if(Number(rec.pompes)>0&&Number(rec.squats)>0)e.classList.add("done");else if(Number(rec.pompes)>0||Number(rec.squats)>0)e.classList.add("partial");if(viewedMonth===today.getMonth()&&d===today.getDate())e.classList.add("today");grid.append(e)}
+ const dist=Number(state.runDistance[viewedMonth]||0),target=runTarget(viewedMonth);$("run-progress").style.width=Math.min(100,dist/target*100)+"%";$("run-caption").textContent=`${dist.toFixed(1)} / ${target} km enregistrés`;
+}
+function runTarget(m){return Math.round(15+(35*m/11))}
+$("prev-month").onclick=()=>{viewedMonth=(viewedMonth+11)%12;renderCalendar()};$("next-month").onclick=()=>{viewedMonth=(viewedMonth+1)%12;renderCalendar()};
+$("activity-date").value=new Date().toISOString().slice(0,10);
+$("activity-form").addEventListener("submit",e=>{e.preventDefault();const item={type:$("activity-type").value,duration:Number($("activity-duration").value),distance:Number($("activity-distance").value)||0,date:$("activity-date").value,note:$("activity-note").value};state.activities.unshift(item);state.points+=Math.max(1,Math.round(item.duration/10));if(item.type==="Course à pied"&&item.distance>0){const m=new Date(item.date+"T12:00:00").getMonth();state.runDistance[m]=(Number(state.runDistance[m])||0)+item.distance}save();e.target.reset();$("activity-duration").value=30;$("activity-date").value=new Date().toISOString().slice(0,10);renderAll();toast("Activité ajoutée !")});
+function renderActivities(){
+ const list=$("activity-list");list.innerHTML="";$("activity-total").textContent=`${state.activities.length} séance${state.activities.length>1?"s":""}`;
+ if(!state.activities.length)list.innerHTML='<p class="empty">Tes activités apparaîtront ici.</p>';
+ state.activities.slice(0,12).forEach(a=>{let d=document.createElement("div");d.className="activity-item";d.innerHTML=`<div><strong>${esc(a.type)}</strong><small>${esc(a.date)} · ${a.duration} min ${a.note?"· "+esc(a.note):""}</small></div><strong>${a.distance? a.distance+" km":"✓"}</strong>`;list.append(d)});
+ const counts={};state.activities.forEach(a=>counts[a.type]=(counts[a.type]||0)+1);const fav=Object.entries(counts).sort((a,b)=>b[1]-a[1])[0];$("favorite-sport").textContent=fav?`${fav[0]} (${fav[1]} séance${fav[1]>1?"s":""})`:"À découvrir…";
+}
+function renderRanking(){
+ const name=state.profile.name||"Moi";const entries=[{name,points:state.points||0,emoji:"A"},{name:"Marine",points:0,emoji:"🌼"},{name:"Julie",points:0,emoji:"🌿"}].sort((a,b)=>b.points-a.points);
+ $("ranking-list").innerHTML=entries.map((x,i)=>`<div class="ranking-row"><span class="rank-num">${i+1}</span><span class="avatar">${x.emoji}</span><span class="rank-name">${esc(x.name)}<small>${i===0&&x.points?"En tête du classement":"Prête à relever le défi"}</small></span><strong class="rank-points">${x.points} pts</strong></div>`).join("");
+ const trophyData=[["🏁","Premier pas",Object.keys(state.days).length>0],["🔥","10 jours réguliers",(state.streak||0)>=10],["🏃","10 activités",state.activities.length>=10],["⭐","100 points",(state.points||0)>=100]];
+ $("trophies").innerHTML=trophyData.map(t=>`<div class="trophy ${t[2]?"":"locked"}"><span>${t[0]}</span>${t[1]}</div>`).join("");
+ const n=Object.values(state.days).filter(x=>x.pompes&&x.squats).length;const period=Math.floor(n/10);$("bzzz-status").textContent=period>(state.bzzzDone||0)?`BZZZ à organiser ! La dernière du classement invite les deux autres.`:`Prochain BZZZ après ${Math.max(1,10-(n%10))} défi(s) complet(s).`;
+ $("bzzz-done").disabled=period<=(state.bzzzDone||0);$("bzzz-done").style.opacity=$("bzzz-done").disabled?".5":"1";
+}
+$("bzzz-done").onclick=()=>{state.bzzzDone=Math.floor(Object.values(state.days).filter(x=>x.pompes&&x.squats).length/10);save();renderRanking();toast("BZZZ enregistré !")};
+$("profile-form").addEventListener("submit",e=>{e.preventDefault();state.profile={name:$("profile-name").value,blaze:$("profile-blaze").value,weight:$("profile-weight").value};save();renderProfile();renderRanking();toast("Profil enregistré !")});
+function renderProfile(){$("profile-name").value=state.profile.name||"";$("profile-blaze").value=state.profile.blaze||"";$("profile-weight").value=state.profile.weight||"";$("profile-display").textContent=state.profile.name||"La championne arrive !";$("profile-blaze-display").textContent=state.profile.blaze||"Choisis ton blaze de winner."}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(s){const t=$("toast");t.textContent=s;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+$("new-boost").onclick=()=>{$("boost-text").textContent=boosts[Math.floor(Math.random()*boosts.length)]};
+$("fun-text").textContent=facts[Math.floor(Math.random()*facts.length)];
+// Robust tab navigation: delegated click handler survives DOM updates and works on mobile.
+function showPage(pageId){
+ const target=document.getElementById(pageId);
+ if(!target || !target.classList.contains("page")) return;
+ document.querySelectorAll("main .page").forEach(page=>{
+   page.classList.toggle("active",page.id===pageId);
+   page.setAttribute("aria-hidden",page.id===pageId?"false":"true");
+ });
+ document.querySelectorAll(".bottom-nav .nav-item").forEach(button=>{
+   const active=button.dataset.page===pageId;
+   button.classList.toggle("active",active);
+   button.setAttribute("aria-current",active?"page":"false");
+ });
+ window.scrollTo({top:0,behavior:"instant"});
+}
+window.showPage=showPage;
+document.addEventListener("click",event=>{
+ const button=event.target.closest(".bottom-nav .nav-item[data-page]");
+ if(!button) return;
+ event.preventDefault();
+ event.stopPropagation();
+ showPage(button.dataset.page);
+},true);
+function renderAll(){renderHome();renderCalendar();renderActivities();renderRanking();renderProfile()}
+renderAll();
+
+</script>
 </body></html>

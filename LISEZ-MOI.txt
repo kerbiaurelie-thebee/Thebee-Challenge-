@@ -3,7 +3,7 @@
 Cette archive est une reconstruction autonome du prototype à partir des décisions et spécifications conservées au 31 décembre 2026.
 
 ## Lancer l'application
-Ouvrir `index.html` dans un navigateur récent (Chrome, Firefox, Safari ou Edge). Une connexion Internet est nécessaire uniquement pour charger les polices Google ; l'application fonctionne sans elles avec une police de secours.
+Ouvrir `index.html` dans un navigateur récent. Le fichier est autonome (CSS et JavaScript intégrés), ce qui évite les erreurs de chemins vers les scripts et styles (Chrome, Firefox, Safari ou Edge). Une connexion Internet est nécessaire uniquement pour charger les polices Google ; l'application fonctionne sans elles avec une police de secours.
 
 ## Identité visuelle validée
 - Interface mobile portrait, défilement vertical et navigation fixe en bas.
@@ -13,7 +13,7 @@ Ouvrir `index.html` dans un navigateur récent (Chrome, Firefox, Safari ou Edge)
 - Abeille remplacée par une illustration sportive au trait fin, esprit tatouage / line art. Pas de photographie.
 
 ## Fonctionnalités présentes dans ce prototype
-- Accueil et double défi quotidien pompes + squats.
+- Accueil et double défi quotidien pompes + squats, avec saisie du nombre réellement effectué et validation séparée.
 - Progression : 1 répétition le 1er janvier 2027, puis +1 chaque jour.
 - Validation séparée des deux exercices, points et série de régularité.
 - Calendrier 2027 avec statut des journées.
