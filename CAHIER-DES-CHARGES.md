@@ -30,3 +30,13 @@ Le prototype reste autonome et sans backend. Ces limites ne doivent pas être pr
 - Formulations individuelles neutres : « l'athlète », « ton profil », « ta séance ».
 - Éviter les accords féminins ou masculins adressés à une personne lorsque le prénom/profil peut être Aurélie, Kerbi ou Kéo.
 - Noms fixes de l'équipe : Aurélie, Kerbi et Kéo.
+
+
+## Règles d’or détaillées — version mise à jour
+- Ambiance : esprit d’équipe, humour bienveillant, encouragement, respect des capacités et du repos ; le classement reste ludique.
+- Défis quotidiens : le nombre de pompes et de squats correspond au numéro du jour dans l’année (1 le 1er janvier, 2 le 2 janvier, etc.). Validation séparée ; 10 points par défi validé.
+- Régularité : la série augmente lorsque les deux défis sont validés deux jours consécutifs.
+- Course collective : objectif mensuel progressif de 15 km en janvier à 50 km en décembre. Le bouton +1 km ajoute un kilomètre au compteur commun du mois affiché ; il ne crédite pas 1 km à chaque participante et ne rapporte pas de points.
+- Activités : environ 1 point par tranche de 10 minutes, calcul arrondi automatiquement, avec un minimum de 1 point par activité.
+- BZZZ : tous les 15 jours, la personne en dernière position au classement invite les deux autres à un moment convivial (café, goûter, apéro, repas, sortie…), avec ou sans alcool. Le BZZZ est marqué comme réalisé après le rendez-vous. Choisir une formule simple et abordable ; ce n’est pas une punition.
+- Limite technique : dans le prototype actuel, les données restent locales à chaque navigateur. Le classement entre les trois téléphones n’est donc pas synchronisé et ne peut pas déterminer de façon fiable la dernière du classement partagé.
