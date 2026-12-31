@@ -1,12 +1,17 @@
-THEBEE CHALLENGE — VERSION DE DÉMONSTRATION CORRIGÉE
+THEBEE CHALLENGE — MAQUETTE VISUELLE VALIDÉE
 
-Sur Android :
-1. Extraire entièrement le ZIP dans un dossier.
-2. Ouvrir le dossier extrait.
-3. Appuyer sur index.html et choisir Chrome.
-4. Saisir une adresse e-mail et un mot de passe quelconques pour accéder à la démonstration.
-5. Le bouton Déconnexion permet de revenir à la page d'accueil.
+Cette archive contient la maquette portrait validée pour la page de connexion :
+- plateau du Larzac en arrière-plan
+- trois sportifs vus de dos, sans se toucher
+- tenues et chaussures Nike
+- identité jaune, crème et vert olive
+- logo calligraphié et formulaire de connexion représenté dans la maquette
 
-IMPORTANT :
-Cette version est une démonstration locale. La connexion n'est pas sécurisée et les données ne sont pas partagées entre les trois participantes. Pour une vraie application publique, il faudra la déployer et connecter un service d'authentification et une base de données.
-Ne pas ouvrir index.html directement depuis l'aperçu du ZIP : il faut d'abord extraire le dossier complet, avec app.html et le dossier assets.
+Ouvrir index.html pour afficher la maquette.
+
+IMPORTANT
+Ceci est un paquet de référence visuelle uniquement. Ce n'est pas la mise à jour complète de l'application :
+il ne contient pas le code source de l'application précédente, son authentification, sa base de données,
+ses classements, ses défis ou ses fonctionnalités. Il ne faut pas le déployer à la place de l'application.
+Pour intégrer ce visuel sans perdre les fonctionnalités existantes, il faut repartir du dépôt GitHub
+ou d'une copie du code source de l'application.
