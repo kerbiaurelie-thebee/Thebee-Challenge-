@@ -1,37 +1,11 @@
-# Thebee challenge — reconstruction visuelle
+THEBEE CHALLENGE — V4
 
-Cette archive est une reconstruction autonome du prototype à partir des décisions et spécifications conservées au 31 décembre 2026.
+Modifications intégrées :
+- Accueil : nombre quotidien de pompes et squats, chacun avec un bouton Valider. Aucun champ de saisie.
+- Course collective : bouton +1 km qui incrémente le compteur commun une seule fois pour l'équipe.
+- Activités : choix par tuiles avec emojis, sans menu déroulant ; saisie durée et distance ; date d'intégration automatique, pas de date à saisir.
+- BZZZ convivial : tous les 15 jours de double défi quotidien validé.
 
-## Lancer l'application
-Ouvrir `index.html` dans un navigateur récent. Le fichier est autonome (CSS et JavaScript intégrés), ce qui évite les erreurs de chemins vers les scripts et styles (Chrome, Firefox, Safari ou Edge). Une connexion Internet est nécessaire uniquement pour charger les polices Google ; l'application fonctionne sans elles avec une police de secours.
+Le projet conserve le stockage local du navigateur du prototype précédent. Le kilomètre collectif et les données ne sont donc pas synchronisés entre plusieurs appareils sans backend partagé.
 
-## Identité visuelle validée
-- Interface mobile portrait, défilement vertical et navigation fixe en bas.
-- Fond crème, jaune pastel `#F7E9A9`, olive doux `#B7C19A`, cartes arrondies et ombres discrètes.
-- Titres calligraphiques / élégants.
-- Logo Thebee challenge avec chaussures de running accrochées au G à réintégrer dans la version graphique finale.
-- Abeille remplacée par une illustration sportive au trait fin, esprit tatouage / line art. Pas de photographie.
-
-## Fonctionnalités présentes dans ce prototype
-- Accueil et double défi quotidien pompes + squats, avec saisie du nombre réellement effectué et validation séparée.
-- Progression : 1 répétition le 1er janvier 2027, puis +1 chaque jour.
-- Validation séparée des deux exercices, points et série de régularité.
-- Calendrier 2027 avec statut des journées.
-- Enregistrement des activités sportives et calcul automatique du sport le plus pratiqué.
-- Défi collectif de course à pied pour exactement trois participantes, avec objectif mensuel progressif de 15 km en janvier à 50 km en décembre.
-- Classement de démonstration, trophées, encouragements et FUN FACT.
-- BZZZ convivial tous les 10 jours : la dernière du classement invite les deux autres, avec ou sans alcool ; rappel visible tant qu'il n'est pas marqué comme réalisé.
-- Profil, « Blaze de winner » et poids de référence au 1er janvier, conservé localement et non affiché dans le classement.
-- Règles d'or et bienveillance.
-
-## Limites techniques importantes
-C'est un prototype fonctionnel local : les données sont enregistrées dans le stockage du navigateur sur l'appareil utilisé. Il ne contient pas de système de comptes e-mail, de connexion sécurisée, de synchronisation entre les trois participantes, de notifications serveur ni de classement réellement partagé. Ces éléments nécessitent un backend et une base de données (par exemple Supabase) ainsi que la configuration des comptes et des autorisations. Ne pas présenter cette archive comme une application collaborative déjà opérationnelle.
-
-Le dépôt GitHub précédemment indiqué était privé et inaccessible depuis l'assistant ; cette reconstruction ne garantit donc pas la compatibilité avec les fichiers exacts de l'ancien dépôt. Avant de remplacer un déploiement existant, conserver une copie de sauvegarde du projet actuel.
-
-
-## Correctif navigation (version 2)
-La navigation du bas dispose maintenant d'un gestionnaire autonome dans la page, en plus du JavaScript principal. Les boutons ont `type=button`, un ordre de superposition renforcé et une URL de script versionnée pour limiter les problèmes de cache.
-
-## Déploiement
-Après extraction, déposer directement à la racine du dépôt Vercel les fichiers `index.html`, `style.css`, `app.js`, `LISEZ-MOI.txt` et `CAHIER-DES-CHARGES.md` (ne pas laisser le tout dans un sous-dossier supplémentaire). Puis lancer un nouveau déploiement.
+Déploiement : remplacer index.html à la racine du dépôt GitHub par ce fichier. Garder les autres fichiers de configuration du dépôt.
