@@ -1,17 +1,90 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thebee challenge — Maquette de connexion validée</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7e9a9"><title>Thebee challenge 🐝</title>
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#f7e9a9}
-body{display:flex;justify-content:center;align-items:flex-start}
-img{display:block;width:100%;max-width:520px;height:auto}
-</style>
-</head>
+:root{--cream:#fffdf5;--yellow:#f7e9a9;--sage:#b7c19a;--sage2:#e8eddc;--ink:#353a2d;--muted:#777b6d;--pink:#f3d9d4;--white:#fff;--line:#e8e5d8;--shadow:0 8px 26px #55521b12}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(130deg,var(--yellow),#f9f2d5 65%,var(--sage2));padding:22px max(18px,calc((100% - 1050px)/2)) 18px;border-bottom:1px solid #e8dfb7}
+.brand{font-family:Georgia,serif;font-style:italic;font-size:clamp(30px,7vw,46px);font-weight:bold;letter-spacing:-1.8px}.brand span{color:#69794e}.tag{color:#6b705e;margin:2px 0 0}
+nav{display:flex;gap:8px;overflow:auto;padding:12px max(14px,calc((100% - 1050px)/2));background:#fffdf5;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav button,.btn{border:0;border-radius:999px;padding:10px 15px;background:var(--sage2);color:var(--ink);font-weight:650;white-space:nowrap;cursor:pointer}
+nav button.active,.btn.primary{background:var(--sage);}.btn.yellow{background:var(--yellow)}.btn.ghost{background:#f4f2e9}
+main{max-width:1050px;margin:20px auto;padding:0 15px 50px}.view{display:none}.view.active{display:block}
+h1,h2,h3{font-family:Georgia,serif;font-weight:600}h1{font-size:27px;margin:8px 0 16px}h2{font-size:22px;margin:0 0 12px}h3{font-size:18px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:17px;box-shadow:var(--shadow);grid-column:span 12}
+.span6{grid-column:span 6}.span4{grid-column:span 4}.span8{grid-column:span 8}
+.kpi{font-size:28px;font-weight:750}.muted,small{color:var(--muted)}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.pill{display:inline-block;background:var(--sage2);border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fffefa;color:var(--ink);font:inherit;margin:5px 0 12px}
+label{font-weight:650;font-size:13px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}
+.monthgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{border:1px solid var(--line);background:#fffefa;border-radius:10px;min-height:58px;padding:5px;text-align:left;cursor:pointer;font-size:12px}.day b{display:block;font-size:14px}.day.done{background:#e8eddc;border-color:#b7c19a}.day.late{background:#fff1d2;border-color:#e8c878}.day.selected{outline:2px solid #69794e}.day.empty{visibility:hidden}
+.bar{height:9px;border-radius:20px;background:#f0eee4;overflow:hidden}.bar i{display:block;height:100%;background:#aab78a;border-radius:20px}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}
+.notice{background:#fff8df;border:1px solid #eee1ad;border-radius:14px;padding:12px;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
+@media(max-width:650px){.span6,.span4,.span8{grid-column:span 12}.formgrid{grid-template-columns:1fr}.card{padding:15px}.day{min-height:52px;padding:4px}.day small{font-size:10px}}
+</style></head>
 <body>
-<img src="maquette-connexion-thebee-challenge.png" alt="Maquette validée de la page de connexion Thebee challenge">
-</body>
-</html>
+<header><div class="brand">Thebee <span>challenge</span> 🐝</div><p class="tag">On transpire ensemble, on trinque ensemble !</p></header>
+<nav id="nav">
+<button class="active" data-view="home">Accueil</button><button data-view="calendar">Calendrier 2027</button><button data-view="running">Course collective</button><button data-view="activities">Activités</button><button data-view="ranking">Classements</button><button data-view="profile">Mon profil</button><button data-view="rules">Règles d'or</button>
+</nav>
+<main>
+<section id="home" class="view active">
+<h1>Bienvenue dans la ruche !</h1>
+<div class="grid">
+<div class="card span8"><div class="row"><div><span class="pill">CHALLENGE DU JOUR</span><h2 id="todayTitle">Tes objectifs du jour</h2></div><div style="font-size:32px">🐝</div></div><div class="grid">
+<div class="card span6" style="box-shadow:none;background:#fffdf5"><h3>💪 Pompes</h3><div class="kpi" id="pushGoal">1</div><small>répétitions à valider</small><button class="btn primary" id="pushBtn">Valider mes pompes</button></div>
+<div class="card span6" style="box-shadow:none;background:#fffdf5"><h3>🦵 Squats</h3><div class="kpi" id="squatGoal">1</div><small>répétitions à valider</small><button class="btn primary" id="squatBtn">Valider mes squats</button></div></div>
+<div class="notice" style="margin-top:12px">Une validation tardive rapporte la moitié des points et casse la série de régularité de 10 jours.</div></div>
+<div class="card span4"><h2>Mon tableau de bord</h2><p><span class="muted">Blaze</span><br><b id="homeBlaze">Aucun blaze renseigné</b></p><div class="row"><span>Mes points</span><b class="kpi" id="myPoints">0</b></div><div class="row"><span>Activités libres</span><b id="activityCount">0</b></div><div class="row"><span>Série actuelle</span><b id="streak">0 jour</b></div><button class="btn yellow" style="width:100%;margin-top:12px" id="boost">JE VEUX UN BOOST !</button><p id="boostText" class="muted"></p></div>
+<div class="card span6"><h2>🏃 Challenge collectif du mois</h2><div class="row"><b id="monthGoal">Objectif : 15 km</b><span id="monthProgress">0 / 15 km</span></div><div class="bar"><i id="monthBar" style="width:0%"></i></div><p class="muted">10 jours pour atteindre l'objectif à trois. Course extérieure et tapis acceptés.</p></div>
+<div class="card span6"><h2>✨ FUN FACT du jour</h2><p id="funFact">Le repos fait partie de l'entraînement : les adaptations se construisent aussi pendant la récupération.</p><small>Source à renseigner dans la version connectée.</small></div>
+</div></section>
+
+<section id="calendar" class="view"><h1>Calendrier 2027</h1><div class="card"><div class="row"><button class="btn ghost" id="prevMonth">←</button><h2 id="monthName">Janvier 2027</h2><button class="btn ghost" id="nextMonth">→</button></div><div class="monthgrid" id="monthDays"></div><p class="muted">Vert : validé · Jaune : validation tardive · Clique sur une date pour consulter ses objectifs.</p><div id="dayDetail" class="notice">Sélectionne une journée dans le calendrier.</div></div></section>
+
+<section id="running" class="view"><h1>Les défis de la ruche 🏃</h1><div class="card"><span class="pill">CHALLENGE COLLECTIF · 10 JOURS</span><h2 id="runTitle">Janvier — 15 km</h2><div class="row"><b>Distance cumulée</b><b id="runDistance">0 / 15 km</b></div><div class="bar"><i id="runBar" style="width:0%"></i></div><p class="muted">Trois participants · tapis et extérieur · les kilomètres de chacun s'additionnent.</p><div class="notice">Les objectifs mensuels progressent de 15 km en janvier à 50 km en décembre. Les distances intermédiaires sont réparties progressivement.</div></div></section>
+
+<section id="activities" class="view"><h1>Mes activités libres</h1><div class="card"><h2>Ajouter une activité</h2><form id="activityForm"><div class="formgrid"><div><label>Discipline</label><select id="actType"><option>Course à pied</option><option>Vélo</option><option>Rameur</option><option>Natation</option><option>Musculation</option><option>Randonnée</option><option>Autre</option></select></div><div><label>Durée (minutes)</label><input id="actDuration" type="number" min="1" required></div><div><label>Distance (km, facultatif)</label><input id="actDistance" type="number" min="0" step=".1"></div><div><label>Répétitions (facultatif)</label><input id="actReps" type="number" min="0"></div></div><label>Commentaire (facultatif)</label><textarea id="actComment" rows="2"></textarea><button class="btn primary">Enregistrer mon activité</button></form></div><div class="card" style="margin-top:14px"><h2>Mon historique</h2><div id="activityList" class="muted">Aucune activité enregistrée.</div></div></section>
+
+<section id="ranking" class="view"><h1>Les classements</h1><div class="grid"><div class="card span6"><h2>🏆 Challenge obligatoire</h2><div id="mandatoryRank">Aucun participant connecté.</div></div><div class="card span6"><h2>🌟 Classement général</h2><div id="generalRank">Aucun participant connecté.</div></div></div><p class="notice">Cette version de démonstration conserve les données sur cet appareil. Le classement partagé entre trois comptes nécessite le branchement du service d'authentification et de la base de données.</p></section>
+
+<section id="profile" class="view"><h1>Mon profil 🐝</h1><div class="card"><form id="profileForm"><div class="formgrid"><div><label>Blaze de winner</label><input id="blaze" placeholder="Ton blaze de champion(ne)" maxlength="24"></div><div><label>Poids de référence au 1er janvier (kg)</label><input id="weight" type="number" min="20" max="300" step=".1" placeholder="Ex. 68,5"></div></div><button class="btn primary">Enregistrer mon profil</button></form><div class="notice">Ton poids est une donnée privée : il n'apparaît ni dans les classements ni sur les profils visibles des autres participants.</div><h2 style="margin-top:20px">Ma préférence sportive</h2><p id="sportPreference">Elle sera calculée automatiquement à partir de tes activités libres enregistrées.</p><div id="sportStats"></div></div></section>
+
+<section id="rules" class="view"><h1>Les règles d'or du Thebee challenge</h1><div class="card"><h2>Les bases</h2><ul><li>Pompes et squats suivent le calendrier commun 2027 et se valident séparément.</li><li>5 points par exercice validé à temps ; 50 % des points en cas de retard.</li><li>Une validation tardive casse la série de régularité.</li><li>10 jours consécutifs avec les deux exercices validés à temps : bonus de 5 points.</li><li>Une activité libre rapporte 10 points une fois par jour maximum. Les activités supplémentaires restent visibles dans l'historique.</li><li>Un challenge collectif de course par mois, pendant 10 jours, à trois participants.</li><li>À chaque étape de 10 jours, le dernier du classement général invite les deux autres à un moment convivial, avec ou sans alcool.</li></ul><h2>Esprit de la ruche</h2><p>Respect, encouragement, pas de moquerie et pas de culpabilisation. On célèbre les progrès, pas la perfection.</p><p><b>On transpire ensemble, on trinque ensemble !</b></p></div></section>
+</main><footer>Thebee challenge 🐝 · Version de reconstruction · 2027</footer>
+<script>
+const $=id=>document.getElementById(id);
+const state=JSON.parse(localStorage.getItem('thebee-demo')||'{}');
+state.profile ||= {}; state.validations ||= {}; state.activities ||= []; state.runs ||= [];
+function save(){localStorage.setItem('thebee-demo',JSON.stringify(state));render()}
+const monthNames=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+function goalFor(date){let d=new Date(date+'T12:00:00');let m=d.getMonth(),day=d.getDate();if(d.getFullYear()!=2027)return 1;
+ if(m===0)return day;
+ let base=31;
+ // progression continues from January: one increment every three calendar days from Feb 1 through Oct 31.
+ if(m<=9){let elapsed=Math.floor((d-new Date('2027-02-01T12:00:00'))/86400000);return base+1+Math.floor(elapsed/3)}
+ let oct31=goalFor('2027-10-31');let nov1=oct31;let elapsed=Math.floor((d-new Date('2027-11-01T12:00:00'))/86400000);return nov1+Math.floor(elapsed/4);
+}
+function dateKey(y,m,d){return `${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`}
+let shownMonth=0,selectedDate='2027-01-01';
+function lateDay(key){return key < '2027-12-30'} // demonstration boundary only; real cutoff uses validation timestamp/deadline
+function renderCalendar(){let first=new Date(2027,shownMonth,1),offset=(first.getDay()+6)%7,days=new Date(2027,shownMonth+1,0).getDate();$('monthName').textContent=monthNames[shownMonth]+' 2027';let html=['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'].map(x=>`<div class="muted" style="text-align:center;font-size:11px">${x}</div>`).join('');for(let i=0;i<offset;i++)html+='<div class="day empty"></div>';for(let d=1;d<=days;d++){let k=dateKey(2027,shownMonth,d),v=state.validations[k]||{},cls=v.push&&v.squat?'done':(v.push||v.squat?'late':'');html+=`<button class="day ${cls} ${selectedDate===k?'selected':''}" data-date="${k}"><b>${d}</b><small>${goalFor(k)} rép.</small></button>`}$('monthDays').innerHTML=html;document.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{selectedDate=b.dataset.date;let v=state.validations[selectedDate]||{};$('dayDetail').innerHTML=`<b>${selectedDate}</b> · Objectif : ${goalFor(selectedDate)} pompes et ${goalFor(selectedDate)} squats.<br>Pompes : ${v.push?'validées':'non validées'} · Squats : ${v.squat?'validés':'non validés'}`;renderCalendar()})}
+function points(){let p=0;for(let v of Object.values(state.validations)){if(v.push)p+=v.pushLate?2.5:5;if(v.squat)p+=v.squatLate?2.5:5}let byDay={};state.activities.forEach(a=>byDay[a.date]=true);p+=Object.keys(byDay).length*10;return p}
+function runGoal(){return Math.round((15+(35*0/11))*10)/10}
+function render(){let today='2027-01-01';$('pushGoal').textContent=goalFor(today);$('squatGoal').textContent=goalFor(today);$('homeBlaze').textContent=state.profile.blaze||'À renseigner';$('blaze').value=state.profile.blaze||'';$('weight').value=state.profile.weight||'';$('myPoints').textContent=points();$('activityCount').textContent=state.activities.length;$('streak').textContent='0 jour';
+ let idx=0;let goal=Math.round(15+35*idx/11);let km=state.runs.reduce((s,x)=>s+Number(x.distance||0),0);$('monthGoal').textContent='Objectif : '+goal+' km';$('monthProgress').textContent=km+' / '+goal+' km';$('monthBar').style.width=Math.min(100,km/goal*100)+'%';$('runTitle').textContent='Janvier — '+goal+' km';$('runDistance').textContent=km+' / '+goal+' km';$('runBar').style.width=Math.min(100,km/goal*100)+'%';
+ $('activityList').innerHTML=state.activities.length?state.activities.slice().reverse().map(a=>`<div class="item"><b>${a.type}</b> · ${a.duration} min ${a.distance? '· '+a.distance+' km':''}<br><small>${a.date}${a.comment?' · '+a.comment:''}</small></div>`).join(''):'Aucune activité enregistrée.';
+ let counts={};state.activities.forEach(a=>counts[a.type]=(counts[a.type]||0)+1);let top=Object.entries(counts).sort((a,b)=>b[1]-a[1]);$('sportPreference').textContent=top.length?'Ta discipline la plus pratiquée : '+top[0][0]+'.':'Elle sera calculée automatiquement à partir de tes activités libres enregistrées.';$('sportStats').innerHTML=top.map(([k,v])=>`<div class="item"><div class="row"><span>${k}</span><b>${v}</b></div></div>`).join('');
+ $('mandatoryRank').innerHTML=`<div class="item"><b>${state.profile.blaze||'Mon blaze'}</b><span style="float:right">${points()} pts</span></div>`;$('generalRank').innerHTML=`<div class="item"><b>${state.profile.blaze||'Mon blaze'}</b><span style="float:right">${points()} pts</span></div>`;renderCalendar()}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===b.dataset.view))});
+$('prevMonth').onclick=()=>{shownMonth=Math.max(0,shownMonth-1);renderCalendar()};$('nextMonth').onclick=()=>{shownMonth=Math.min(11,shownMonth+1);renderCalendar()};
+$('profileForm').onsubmit=e=>{e.preventDefault();state.profile.blaze=$('blaze').value.trim();state.profile.weight=$('weight').value;save();alert('Profil enregistré sur cet appareil.')};
+function validate(which){let k='2027-01-01';let v=state.validations[k]||{};v[which]=true;v[which+'Late']=false;state.validations[k]=v;save();alert(which==='push'?'Pompes validées !':'Squats validés !')}
+$('pushBtn').onclick=()=>validate('push');$('squatBtn').onclick=()=>validate('squat');
+$('activityForm').onsubmit=e=>{e.preventDefault();state.activities.push({type:$('actType').value,duration:$('actDuration').value,distance:$('actDistance').value,reps:$('actReps').value,comment:$('actComment').value,date:new Date().toISOString().slice(0,10)});e.target.reset();save();alert('Activité ajoutée !')};
+$('boost').onclick=()=>{$('boostText').textContent=['Chaque répétition compte. Même les petites victoires font les grands parcours ! 🐝','Tu n’as pas besoin d’être au top tous les jours. Juste de revenir quand tu peux.','La seule personne à battre, c’est celle que tu étais hier.','Respire, relève la tête : tu fais déjà partie de la ruche !'][Math.floor(Math.random()*4)]};
+render();
+</script></body></html>
