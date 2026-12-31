@@ -14,22 +14,17 @@
   <div class="brand">
     <div class="bee-mark" aria-label="Abeille sportive dessin au trait">
       <svg viewBox="0 0 100 82" role="img" aria-hidden="true">
-        <g fill="none" stroke="#596044" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M43 25 C28 5 11 11 17 28 C22 38 34 36 43 31"/>
-          <path d="M54 24 C66 4 86 9 82 26 C79 37 66 36 56 31"/>
-          <path d="M43 27 C51 18 67 22 70 36 C74 52 60 63 47 58 C34 54 32 37 43 27Z"/>
-          <path d="M40 37 L66 42 M39 46 L65 50"/>
-          <path d="M43 25 Q39 16 43 12 M55 23 Q59 14 57 10"/>
-          <path d="M43 58 Q31 68 23 62 M57 58 Q68 68 78 61"/>
-          <path d="M28 61 l-5 5 m5 -5 l1 7 M75 60 l6 5 m-6 -5 l-1 7"/>
-          <path d="M38 31 Q30 27 26 31 M67 31 Q74 27 78 31"/>
-          <path d="M46 34 q3 -3 6 0 M57 35 q3 -3 5 0"/>
-          <path d="M50 41 q4 4 8 0"/>
-          <path d="M34 55 l-8 9 M64 56 l10 8"/>
-          <path d="M24 64 l-7 3 M76 64 l7 3"/>
+        <g fill="none" stroke="#596044" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 23C24 2 7 11 15 27c5 9 16 10 27 5M57 23C72 2 91 11 84 27c-5 9-16 10-27 5"/>
+          <path d="M40 26c8-8 23-8 30 2 8 12 1 27-12 30-13 3-25-7-23-20 0-5 2-9 5-12Z"/>
+          <path d="M38 37l30 8M38 46l27 7"/>
+          <path d="M43 25l-5-9m18 7 7-9"/>
+          <path d="M43 55L29 69l-10 1m43-10 12 12 10 1"/>
+          <path d="M28 69l-8-4m8 4-2 7m48-5 9-4m-9 4 2 7"/>
+          <path d="M39 54l-9 7-7-1m43-5 9 5 7-2"/>
+          <path d="M15 27l-5 5m74-5 5 5"/>
         </g>
-        <path d="M34 19 Q24 10 19 20 Q17 29 28 31" fill="#F7E9A9" opacity=".8"/>
-        <path d="M62 18 Q75 10 80 20 Q81 29 70 31" fill="#F7E9A9" opacity=".8"/>
+        <path d="M23 18q-5-8-9-1m63 1q5-8 9-1" fill="none" stroke="#9BA77A" stroke-width="1.5" stroke-linecap="round"/>
       </svg>
     </div>
     <div><div class="brand-name">Thebee <span>challenge</span></div><div class="tagline">Un jour après l'autre, ensemble.</div></div>
@@ -38,12 +33,12 @@
 </header>
 <main>
 <section id="home" class="page active">
-  <div class="welcome"><div><p class="eyebrow" id="today-label">TON DÉFI DU JOUR</p><h1>Prête à faire<br><em>bourdonner</em> la journée ?</h1></div><div class="hero-bee">🐝</div></div>
+  <div class="welcome"><div><p class="eyebrow" id="today-label">TON DÉFI DU JOUR</p><h1>Prête à faire<br><em>bourdonner</em> la journée ?</h1></div><div class="hero-bee" aria-label="Abeille sportive en mouvement"><svg viewBox="0 0 160 130" role="img"><g fill="none" stroke="#596044" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M65 39C43 5 15 13 22 38c5 17 26 20 43 9M91 38c23-34 51-25 45 0-5 17-26 20-43 9"/><path d="M58 48c7-17 37-21 51-3 15 20 4 49-18 55-22 6-43-10-40-32 1-8 3-14 7-20Z"/><path d="M55 60l52 13M55 76l47 12"/><path d="M70 46l-5-14m35 14 8-14M61 91l-19 18m58-13 22 12"/><path d="M43 109l-15 2m94-4 14 6M44 107l-2 12m79-12 5 12"/><path d="M70 56q5-4 10 0m12 3q5-4 10 0M80 71q8 6 15 0"/><path d="M50 54q-13-8-20 1m75 2q14-7 21 3"/><path d="M62 92q-15 10-22 5m63 4q13 8 21 1"/></g><path d="M31 34q-3-15 11-16 11 1 17 17m60-1q8-16 18-12 9 7 3 19" fill="#f7e9a9" stroke="#596044" stroke-width="2"/></svg></div></div>
   <div class="daily-card">
     <div class="card-head"><div><span class="eyebrow">LE DOUBLE DÉFI</span><h2 id="day-title">Jour 1</h2></div><span class="date-chip" id="date-chip">1 JAN.</span></div>
     <div class="exercise-grid">
-      <div class="exercise"><span class="exercise-icon">✊</span><strong id="push-count">1</strong><span>pompe(s)</span><button class="validate" data-ex="pompes">Valider</button><small id="push-status">À faire</small></div>
-      <div class="exercise"><span class="exercise-icon">◉</span><strong id="squat-count">1</strong><span>squat(s)</span><button class="validate" data-ex="squats">Valider</button><small id="squat-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon">✊</span><strong id="push-count">1</strong><span>pompe(s)</span><label class="rep-entry">Réalisées<input id="push-done" type="number" min="0" step="1" placeholder="0"></label><button class="validate" data-ex="pompes">Enregistrer</button><small id="push-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon">◉</span><strong id="squat-count">1</strong><span>squat(s)</span><label class="rep-entry">Réalisées<input id="squat-done" type="number" min="0" step="1" placeholder="0"></label><button class="validate" data-ex="squats">Enregistrer</button><small id="squat-status">À faire</small></div>
     </div>
     <p class="hint">La progression commence à 1 répétition le 1er janvier, puis augmente de 1 chaque jour.</p>
     <div class="progress"><div id="daily-progress"></div></div><div class="progress-caption" id="daily-caption">0 / 2 défis validés</div>
@@ -104,11 +99,11 @@
 </section>
 </main>
 <nav class="bottom-nav">
-<button class="nav-item active" data-page="home"><span>⌂</span>Accueil</button>
-<button class="nav-item" data-page="calendar"><span>▦</span>Calendrier</button>
-<button class="nav-item" data-page="activities"><span>＋</span>Activités</button>
-<button class="nav-item" data-page="ranking"><span>♛</span>Classement</button>
-<button class="nav-item" data-page="profile"><span>♡</span>Profil</button>
+<button type="button" class="nav-item active" data-page="home"><span>⌂</span>Accueil</button>
+<button type="button" class="nav-item" data-page="calendar"><span>▦</span>Calendrier</button>
+<button type="button" class="nav-item" data-page="activities"><span>＋</span>Activités</button>
+<button type="button" class="nav-item" data-page="ranking"><span>♛</span>Classement</button>
+<button type="button" class="nav-item" data-page="profile"><span>♡</span>Profil</button>
 </nav>
 <div id="toast" role="status"></div>
 <script src="app.js"></script>

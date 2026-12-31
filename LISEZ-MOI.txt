@@ -28,3 +28,10 @@ Ouvrir `index.html` dans un navigateur récent (Chrome, Firefox, Safari ou Edge)
 C'est un prototype fonctionnel local : les données sont enregistrées dans le stockage du navigateur sur l'appareil utilisé. Il ne contient pas de système de comptes e-mail, de connexion sécurisée, de synchronisation entre les trois participantes, de notifications serveur ni de classement réellement partagé. Ces éléments nécessitent un backend et une base de données (par exemple Supabase) ainsi que la configuration des comptes et des autorisations. Ne pas présenter cette archive comme une application collaborative déjà opérationnelle.
 
 Le dépôt GitHub précédemment indiqué était privé et inaccessible depuis l'assistant ; cette reconstruction ne garantit donc pas la compatibilité avec les fichiers exacts de l'ancien dépôt. Avant de remplacer un déploiement existant, conserver une copie de sauvegarde du projet actuel.
+
+
+## Correctif navigation (version 2)
+La navigation du bas dispose maintenant d'un gestionnaire autonome dans la page, en plus du JavaScript principal. Les boutons ont `type=button`, un ordre de superposition renforcé et une URL de script versionnée pour limiter les problèmes de cache.
+
+## Déploiement
+Après extraction, déposer directement à la racine du dépôt Vercel les fichiers `index.html`, `style.css`, `app.js`, `LISEZ-MOI.txt` et `CAHIER-DES-CHARGES.md` (ne pas laisser le tout dans un sous-dossier supplémentaire). Puis lancer un nouveau déploiement.
