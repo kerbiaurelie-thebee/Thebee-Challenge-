@@ -42,8 +42,45 @@ main .page.active{display:block!important}
   <div class="daily-card">
     <div class="card-head"><div><span class="eyebrow">LE DOUBLE DÉFI</span><h2 id="day-title">Jour 1</h2></div><span class="date-chip" id="date-chip">1 JAN.</span></div>
     <div class="exercise-grid">
-      <div class="exercise"><span class="exercise-icon" role="img" aria-label="Person réalisant une pompe"><svg viewBox="0 0 140 92" aria-hidden="true"><g fill="none" stroke="#596044" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="103" cy="25" r="10" fill="#f7e9a9"/><path d="M91 36 67 48 43 50 26 65M67 48l18 18 23 0M43 50 30 72M19 74h105"/><path d="m58 46 12 4" stroke="#9ba77a" stroke-width="7"/></g><path d="M15 81h112" stroke="#b7c19a" stroke-width="3" stroke-linecap="round"/></svg></span><strong id="push-count">1</strong><span>pompes à effectuer</span><button type="button" class="validate" data-ex="pompes">Valider</button><small id="push-status">À faire</small></div>
-      <div class="exercise"><span class="exercise-icon" role="img" aria-label="Person réalisant un squat"><svg viewBox="0 0 140 92" aria-hidden="true"><g fill="none" stroke="#596044" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="72" cy="14" r="10" fill="#f7e9a9"/><path d="m70 27-4 23-22 13-15 17M66 50l24 10 18 18M66 50l-5 20 20 9M65 34l-20 12M69 34l21 8"/><path d="M18 82h108" stroke="#b7c19a" stroke-width="3"/></g></svg></span><strong id="squat-count">1</strong><span>squats à effectuer</span><button type="button" class="validate" data-ex="squats">Valider</button><small id="squat-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon" role="img" aria-label="Person réalisant une pompe"><svg viewBox="0 0 160 100" aria-hidden="true">
+<path d="M9 88H151" stroke="#c5c9ad" stroke-width="3" stroke-linecap="round"/>
+<!-- corps horizontal en gainage -->
+<path d="M105 49 Q84 54 63 59" fill="none" stroke="#87936a" stroke-width="17" stroke-linecap="round"/>
+<!-- jambes tendues -->
+<path d="M63 59 Q43 65 23 76" fill="none" stroke="#6f7d55" stroke-width="12" stroke-linecap="round"/>
+<path d="M25 75 L14 81 L8 81" fill="none" stroke="#596044" stroke-width="5" stroke-linecap="round"/>
+<!-- bras fléchis, mains sous les épaules -->
+<path d="M105 50 Q97 57 94 67 L112 83" fill="none" stroke="#d9b18d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 52 Q88 59 86 69 L103 85" fill="none" stroke="#e6c19e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 83 L121 84 M100 85 L114 87" stroke="#596044" stroke-width="3.5" stroke-linecap="round"/>
+<!-- tête et cheveux -->
+<circle cx="120" cy="36" r="10" fill="#e6c19e" stroke="#596044" stroke-width="2.5"/>
+<path d="M111 34 Q112 22 123 24 Q131 26 131 35 Q124 30 117 33" fill="#596044"/>
+</svg></span><strong id="push-count">1</strong><span>pompes à effectuer</span><button type="button" class="validate" data-ex="pompes">Valider</button><small id="push-status">À faire</small></div>
+      <div class="exercise"><span class="exercise-icon" role="img" aria-label="Person réalisant un squat"><svg viewBox="0 0 160 100" aria-hidden="true">
+<path d="M10 89H150" stroke="#c5c9ad" stroke-width="3" stroke-linecap="round"/>
+<!-- Athletic side-profile squat: hips back, bent knees, feet flat, chest lifted -->
+<!-- torso and shorts -->
+<path d="M75 28 Q88 30 95 43 L86 60 Q72 62 61 53 L64 36Z" fill="#87936a" stroke="#596044" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- head -->
+<circle cx="82" cy="17" r="10" fill="#e6c19e" stroke="#596044" stroke-width="2.5"/>
+<path d="M73 16 Q74 4 85 6 Q93 8 93 17 Q85 12 78 15" fill="#596044"/>
+<!-- arms reaching forward for balance -->
+<path d="M88 34 Q101 35 112 42 L127 40" fill="none" stroke="#d9b18d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 41 Q101 44 112 49 L128 47" fill="none" stroke="#e6c19e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 40 L134 39 M127 47 L135 46" stroke="#596044" stroke-width="2.5" stroke-linecap="round"/>
+<!-- near leg: thigh angled forward, shin nearly vertical -->
+<path d="M78 57 Q96 60 111 70" fill="none" stroke="#87936a" stroke-width="13" stroke-linecap="round"/>
+<path d="M111 70 Q116 78 115 86" fill="none" stroke="#d9b18d" stroke-width="9" stroke-linecap="round"/>
+<path d="M115 86 Q128 88 139 87" fill="none" stroke="#596044" stroke-width="5" stroke-linecap="round"/>
+<!-- far leg -->
+<path d="M69 56 Q83 65 91 74" fill="none" stroke="#6f7d55" stroke-width="11" stroke-linecap="round"/>
+<path d="M91 74 Q94 81 91 87" fill="none" stroke="#e6c19e" stroke-width="8" stroke-linecap="round"/>
+<path d="M91 87 L109 88" fill="none" stroke="#596044" stroke-width="4" stroke-linecap="round"/>
+<!-- knee articulation cues -->
+<circle cx="111" cy="70" r="5" fill="#e6c19e" stroke="#596044" stroke-width="1.8"/>
+<circle cx="91" cy="74" r="4" fill="#d9b18d" stroke="#596044" stroke-width="1.5"/>
+</svg></span><strong id="squat-count">1</strong><span>squats à effectuer</span><button type="button" class="validate" data-ex="squats">Valider</button><small id="squat-status">À faire</small></div>
     </div>
     <p class="hint">La progression commence à 1 répétition le 1er janvier, puis augmente de 1 chaque jour.</p>
     <div class="progress"><div id="daily-progress"></div></div><div class="progress-caption" id="daily-caption">0 / 2 défis validés</div>
