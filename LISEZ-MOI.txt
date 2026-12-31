@@ -1,9 +1,17 @@
-THEBEE CHALLENGE — V5
+THEBEE CHALLENGE — V19 CONNECTÉE — ÉDITION 2027
 
-Noms : Aurélie, Kerbi et Kéo.
+Participantes : Aurélie, Kerbi et Kéo.
 Mascotte : abeille sportive minimaliste au trait fin.
-Bloc de motivation simplifié : « Petit boost » / « Encore ».
+Identité visuelle : conserver exactement l'interface V19 validée.
 
-Le ZIP contient index.html et le cahier des charges actualisé. Pour publier, remplace le index.html à la racine du dépôt GitHub et conserve les fichiers de configuration existants.
+Cette version ajoute une vraie connexion individuelle via Supabase :
+- création de compte par e-mail et mot de passe ;
+- association à l'une des trois participantes avec un code personnel à usage unique ;
+- données personnelles synchronisées entre appareils ;
+- classement partagé, points et activités ;
+- kilomètres collectifs et BZZZ partagés ;
+- poids de référence privé par défaut.
 
-IMPORTANT — prototype local : les données sont stockées dans le navigateur. Les trois participantes ne partagent pas encore leurs points, activités ou kilomètres entre téléphones. Il manque une authentification et une base de données commune pour obtenir un véritable classement collectif. Le poids de référence reste local. Le bouton BZZZ ne fait qu'enregistrer localement la réalisation du rendez-vous, sans envoyer d'invitation.
+Chaque participante crée son propre compte depuis son téléphone. Ne pas précréer les comptes et ne jamais partager les mots de passe.
+
+Le code client utilise uniquement une clé Supabase publishable. Aucune clé service_role ni secret serveur n'est embarqué.

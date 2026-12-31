@@ -40,3 +40,13 @@ Le prototype reste autonome et sans backend. Ces limites ne doivent pas être pr
 - Activités : environ 1 point par tranche de 10 minutes, calcul arrondi automatiquement, avec un minimum de 1 point par activité.
 - BZZZ : tous les 15 jours, la personne en dernière position au classement invite les deux autres à un moment convivial (café, goûter, apéro, repas, sortie…), avec ou sans alcool. Le BZZZ est marqué comme réalisé après le rendez-vous. Choisir une formule simple et abordable ; ce n’est pas une punition.
 - Limite technique : dans le prototype actuel, les données restent locales à chaque navigateur. Le classement entre les trois téléphones n’est donc pas synchronisé et ne peut pas déterminer de façon fiable la dernière du classement partagé.
+
+## Implémentation connectée — 31 décembre 2026
+- Authentification Supabase par e-mail et mot de passe.
+- Inscription autonome avec code d'invitation à usage unique lié à une place nominative.
+- Sauvegarde des données personnelles dans `participant_app_state`, avec RLS activée.
+- Classement partagé via `get_thebee_leaderboard`.
+- Cumul des contributions kilométriques de l'équipe via `get_thebee_shared_state`.
+- Statut BZZZ partagé entre les comptes.
+- Poids de référence stocké dans `profiles` et privé par défaut.
+- L'interface attend une URL publique autorisée dans Supabase Auth > URL Configuration pour les liens de confirmation d'e-mail.

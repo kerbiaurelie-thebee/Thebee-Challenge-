@@ -26,9 +26,9 @@ main .page.active{display:block!important}
 
 
 .field-title{font-size:11px;color:#777a6b;margin:10px 0}.sport-picker{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 16px}.sport-choice{border:1px solid #ece8d8;background:#fff;border-radius:14px;padding:10px 4px;color:#777a6b;font:600 10px "DM Sans";display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;min-height:70px}.sport-choice span{font-size:23px}.sport-choice.selected{border:2px solid #9ba77a;background:#f1f3e9;color:#596044}.run-add-row{display:flex;justify-content:center;margin:14px 0}.run-add-row .primary{max-width:230px;margin:0}.exercise .validate{min-width:0;width:100%;margin-top:12px}.exercise small{min-height:12px}
-
 @media(max-width:649px){
   body{padding-bottom:170px}
+  body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:68px;background:#fffdf5;z-index:9998;pointer-events:none}
   .bottom-nav{bottom:68px}
   #toast{bottom:153px}
 }

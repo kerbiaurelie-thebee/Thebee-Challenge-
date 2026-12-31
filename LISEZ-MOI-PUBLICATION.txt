@@ -1,0 +1,17 @@
+THEBEE CHALLENGE 2027 — VERSION CONNECTÉE
+
+Cette version conserve l'interface V19 validée et ajoute :
+- création de compte et connexion par e-mail + mot de passe ;
+- association du compte à une place Aurélie / Kerbi / Kéo via un code personnel à usage unique ;
+- sauvegarde des points, validations quotidiennes, activités, profil et kilomètres dans Supabase ;
+- classement partagé entre les trois comptes ;
+- compteur collectif de kilomètres et statut BZZZ partagés ;
+- actualisation automatique du classement et du compteur toutes les 15 secondes ;
+- poids privé par défaut.
+
+PUBLICATION
+1. Déployer le contenu de ce dossier à la racine du site Netlify existant (index.html doit être à la racine).
+2. Dans Supabase > Authentication > URL Configuration, vérifier que l'URL publique du site Netlify est autorisée dans Redirect URLs. Si nécessaire, ajouter l'URL exacte du site et https://*.netlify.app/**.
+3. Garder la confirmation d'adresse e-mail activée. Chaque participante crée son compte depuis son téléphone, confirme son e-mail, puis son code d'invitation est associé automatiquement.
+
+Le code client contient uniquement l'URL Supabase et une clé publishable (publique). Aucune clé service_role ni aucun secret serveur n'est embarqué.
